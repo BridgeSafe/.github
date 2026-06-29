@@ -19,3 +19,4 @@ Large crypto transactions don't fit retail rails. We bridge that gap with regula
 
 - **Pay with Crypto** → https://bridgesafe.co/pay-with-crypto
 - **OTC desk** → https://bridgesafe.co/otc/
+- **Anything else** → james@bridgesafe.co
