@@ -1,7 +1,3 @@
-# BridgeSafe
-
-BridgeSafe provides regulated, compliant infrastructure for large cryptocurrency transactions.
-
 ![BridgeSafe](./assets/hero-github-banner.png)
 
 ---
