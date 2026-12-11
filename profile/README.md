@@ -1,18 +1,16 @@
-![BridgeSafe](./assets/bridgesafe-og.png)
+![BridgeSafe: crypto-funded real estate, closed the traditional way](./assets/bridgesafe-og.png)
 
----
+BridgeSafe coordinates verification so you can focus on the deal.
 
 ## What we do
 
-- **Pay with Crypto** — Close real estate transactions using Bitcoin, Ethereum, and stablecoins, coordinated with licensed escrow and settlement partners.
-- **OTC** — Move size without moving the market. Private, high-touch execution for large trades.
+- **Pay with crypto.** For buyers who want to use crypto to buy property. BridgeSafe handles the first conversation, the assessment, and coordination of verification and documentation. The crypto is converted to dollars before it reaches escrow, and the agreed-upon escrow provider closes the deal the traditional way.
+- **OTC.** For larger trades between crypto and dollars. BridgeSafe handles the first call and the coordination. A third-party OTC partner checks the client's identity and executes the trade.
 
-## Why BridgeSafe
+BridgeSafe never holds client funds or keys.
 
-Moving significant value in crypto — closing a property deal, settling a large trade — means coordinating parties, approvals, and settlement that retail rails weren't built for. BridgeSafe provides the coordination and verification layer that keeps those transactions clear and auditable, while licensed escrow and settlement partners handle regulated activity.
+## Talk to us
 
-## Get started
-
-- **Pay with Crypto** → https://bridgesafe.co/pay-with-crypto
-- **OTC desk** → https://bridgesafe.co/otc
-- **Anything else** → james@bridgesafe.co
+- Paying with crypto: https://bridgesafe.co/pay-with-crypto
+- OTC: https://bridgesafe.co/otc
+- Anything else: https://bridgesafe.co/contact
