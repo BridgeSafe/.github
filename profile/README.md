@@ -1,6 +1,5 @@
+<!-- generated from bridgesafe/materials@materials-v2026.12.2/org-profile/bridgesafe-org-profile-readme-v02.md; edit there -->
 ![BridgeSafe: crypto-funded real estate, closed the traditional way](./assets/bridgesafe-og.png)
-
-BridgeSafe coordinates verification so you can focus on the deal.
 
 ## What we do
 
@@ -8,6 +7,11 @@ BridgeSafe coordinates verification so you can focus on the deal.
 - **OTC.** For larger trades between crypto and dollars. BridgeSafe handles the first call and the coordination. A third-party OTC partner checks the client's identity and executes the trade.
 
 BridgeSafe never holds client funds or keys.
+
+## Learn more
+
+- Learning Center: https://bridgesafe.co/learning-center
+- Glossary: https://bridgesafe.co/glossary
 
 ## Talk to us
 
